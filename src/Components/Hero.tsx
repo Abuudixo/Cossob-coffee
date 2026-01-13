@@ -2,7 +2,7 @@ import React from 'react';
 import { ChevronDown } from 'lucide-react';
 
 export const Hero = () => {
-  return (np
+  return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-stone-950">
       <div className="absolute inset-0 overflow-hidden">
         <div 
